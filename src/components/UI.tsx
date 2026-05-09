@@ -37,10 +37,9 @@ export function UI() {
         <div className="absolute left-1/2 -translate-x-1/2 top-0 flex gap-2 opacity-80 pointer-events-none hidden sm:flex">
           <div className="flex items-center gap-2 text-xs font-mono text-white bg-white/5 px-3 py-1.5 rounded-full backdrop-blur-sm border border-white/10">
             <div className="flex gap-1">
-              <span className="font-bold bg-white/20 px-1.5 py-0.5 rounded text-white text-[10px]">A</span>
-              <span className="font-bold bg-white/20 px-1.5 py-0.5 rounded text-white text-[10px]">W</span>
-              <span className="font-bold bg-white/20 px-1.5 py-0.5 rounded text-white text-[10px]">S</span>
-              <span className="font-bold bg-white/20 px-1.5 py-0.5 rounded text-white text-[10px]">D</span>
+              <span className="font-bold bg-white/20 px-1.2 py-0.5 rounded text-white text-[9px]">WASD</span>
+              <span className="text-white/40">/</span>
+              <span className="font-bold bg-white/20 px-1.2 py-0.5 rounded text-white text-[9px]">ARROWS</span>
             </div>
             <span className="text-white/70 uppercase tracking-wider text-[10px]">Steer</span>
           </div>

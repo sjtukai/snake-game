@@ -198,26 +198,19 @@ export function GameScene() {
         return;
       }
 
-      if ((e.key === 'a' || e.key === 'A') && !inputs.current.left) { inputs.current.left = true; }
-      if ((e.key === 'd' || e.key === 'D') && !inputs.current.right) { inputs.current.right = true; }
-      if ((e.key === 'w' || e.key === 'W' || e.key === 'Shift') && !inputs.current.boost) { inputs.current.boost = true; }
-      
-      // Directional keys
-      if (e.key === 'ArrowLeft') inputs.current.left = true;
-      if (e.key === 'ArrowRight') inputs.current.right = true;
-      if (e.key === 'ArrowUp') inputs.current.up = true;
-      if (e.key === 'ArrowDown') inputs.current.down = true;
+      if ((e.key === 'a' || e.key === 'A' || e.key === 'ArrowLeft')) inputs.current.left = true;
+      if ((e.key === 'd' || e.key === 'D' || e.key === 'ArrowRight')) inputs.current.right = true;
+      if ((e.key === 'w' || e.key === 'W' || e.key === 'ArrowUp')) inputs.current.up = true;
+      if ((e.key === 's' || e.key === 'S' || e.key === 'ArrowDown')) inputs.current.down = true;
+      if (e.key === 'Shift' && !inputs.current.boost) { inputs.current.boost = true; }
     };
 
     const handleKeyUp = (e: KeyboardEvent) => {
-      if ((e.key === 'a' || e.key === 'A')) inputs.current.left = false;
-      if ((e.key === 'd' || e.key === 'D')) inputs.current.right = false;
-      if ((e.key === 'w' || e.key === 'W' || e.key === 'Shift')) inputs.current.boost = false;
-
-      if (e.key === 'ArrowLeft') inputs.current.left = false;
-      if (e.key === 'ArrowRight') inputs.current.right = false;
-      if (e.key === 'ArrowUp') inputs.current.up = false;
-      if (e.key === 'ArrowDown') inputs.current.down = false;
+      if ((e.key === 'a' || e.key === 'A' || e.key === 'ArrowLeft')) inputs.current.left = false;
+      if ((e.key === 'd' || e.key === 'D' || e.key === 'ArrowRight')) inputs.current.right = false;
+      if ((e.key === 'w' || e.key === 'W' || e.key === 'ArrowUp')) inputs.current.up = false;
+      if ((e.key === 's' || e.key === 'S' || e.key === 'ArrowDown')) inputs.current.down = false;
+      if (e.key === 'Shift') inputs.current.boost = false;
     };
 
     const handleBlur = () => {
